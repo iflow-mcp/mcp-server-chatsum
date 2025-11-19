@@ -1,8 +1,8 @@
 {
-  "name": "mcp-server-chatsum",
+  "name": "@iflow-mcp/mcp-server-chatsum",
   "version": "0.1.0",
   "description": "Summarize your chat messages.",
-  "private": true,
+
   "type": "module",
   "bin": {
     "mcp-server-chatsum": "./build/index.js"
